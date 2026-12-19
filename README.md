@@ -1,6 +1,5 @@
 # E-Extract-Smart-Component-Recovery
-AI-powered smart component detection and recovery system for identifying faulty electronic components in waste PCBs and promoting reuse through QR-based tracking
-E-Extract: Smart Component Recovery
+E-Extract is an AI-powered smart component recovery system designed to identify faulty and working electronic components from waste PCBs and promote component reuse through QR-based tracking.
 
 Team Name: SprintMinds
 
@@ -39,13 +38,20 @@ The proposed system aims to use AI-based detection, component testing and QR-bas
 Status: Initial Planning and Development
 
 Hardware implementation and software development are yet to be completed.
+## Future Scope
+- AI-powered component identification.
+- Digital component passport using QR codes.
+- Component recovery marketplace.
+- Robotic-assisted component handling.
 
 7. Team Members
 
-Name Department
-Sathiyadharshini G ECE (B)
-Yuvan T Aeronautical
-Prasanth K AIDS (A)
-Mounika T AIDS (B)
+| Name | Department |
+|---|---|
+| Sathiyadharshini G | ECE (B) |
+| Yuvan T | Aeronautical |
+| Prasanth K | AIDS (A) |
+| Mounika T | AIDS (B) |
+
 
 Team Motto: Detect, Recover, and Reuse.
